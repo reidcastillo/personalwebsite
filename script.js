@@ -1,4 +1,14 @@
 const projectCopy = {
+  fieldwork: {
+    kicker: "06 / Architectural Specifications · Full Stack",
+    title: "Fieldwork",
+    body: [
+      "Fieldwork helps design teams navigate architectural specifications and understand how a single change can affect multiple documents. Users can search design standards, explore related sections and identify documents that may require review when a specification changes.",
+      "The platform draws from 180 real specification sections published by the New York State Office of General Services. Users can trace cross-references, access original source documents and compare project specifications through a responsive, mobile-friendly interface.",
+      "I built Fieldwork using JavaScript, HTML, CSS and Python. I developed a document indexing pipeline and a dependency graph that maps relationships between architectural specifications. Inspired by how software engineers track dependencies, I applied the same principle to architectural document management to simplify research and change coordination.",
+    ],
+    actions: [{ label: "view project", href: "https://fieldwrk.vercel.app/#impact/064116" }],
+  },
   crossword: {
     kicker: "05 / Mini Duel · Product + Full Stack",
     title: "Mini Duel",

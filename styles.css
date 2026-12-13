@@ -1883,13 +1883,23 @@ h1 {
   }
 }
 
-/* Five projects: one row on desktop, three rows on narrow screens. */
+/* Six projects: one row on desktop, three rows on narrow screens. */
 .bulletin-board {width:min(96%,920px)}
-.project-slip[data-project="launch"] {--x:-320px !important}
-.project-slip[data-project="tool"] {--x:-160px !important}
-.project-slip[data-project="archive"] {--x:0px !important}
-.project-slip[data-project="system"] {--x:160px !important}
-.project-slip[data-project="crossword"] {--x:320px !important;font-size:1.1rem;gap:8px}
+.project-slip[data-project="crossword"] {font-size:1.1rem;gap:8px}
+@media (width > 800px) {
+ .bulletin-board .project-slip {
+  --x:0px !important;
+  width:14%;
+  font-size:clamp(1rem, 1.65vw, 1.25rem);
+  padding-inline:8px;
+ }
+ .project-slip[data-project="launch"] {left:8.333%}
+ .project-slip[data-project="tool"] {left:25%}
+ .project-slip[data-project="archive"] {left:41.667%}
+ .project-slip[data-project="system"] {left:58.333%}
+ .project-slip[data-project="crossword"] {left:75%}
+ .project-slip[data-project="fieldwork"] {left:91.667%}
+}
 @media(max-width:800px) {
  .bulletin-board {height:510px;width:calc(100% - 12px)}
  .cup-wrap {min-height:810px}
@@ -1898,7 +1908,8 @@ h1 {
  .project-slip[data-project="tool"] {--x:70px !important;--y:-165px !important}
  .project-slip[data-project="archive"] {--x:-70px !important;--y:0px !important}
  .project-slip[data-project="system"] {--x:70px !important;--y:0px !important}
- .project-slip[data-project="crossword"] {--x:0px !important;--y:165px !important}
+ .project-slip[data-project="crossword"] {--x:-70px !important;--y:165px !important}
+ .project-slip[data-project="fieldwork"] {--x:70px !important;--y:165px !important}
 }
 
 /* Keep project details inside the viewport with a nearly square desktop window. */
